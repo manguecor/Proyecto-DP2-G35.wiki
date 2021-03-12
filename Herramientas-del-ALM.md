@@ -8,4 +8,5 @@ Para la integración de Travis en el repositorio se ha seguido la [documentació
 3. Cada vez que se realize un commit, se lanzará una build en Travis
 
 ## Heroku
+idem para Heroku
  
